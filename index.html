@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3ebdd">
+  <meta name="description" content="Café Cultural — café, arte, música e encontros no Centro Histórico de Porto Alegre.">
+  <title>Café Cultural — Café, arte e encontros</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">
+    <span>CAFÉ, ARTE & BOAS IDEIAS</span>
+    <span>PORTO ALEGRE · RS</span>
+  </div>
+
+  <header class="cabecalho">
+    <a class="marca" href="#inicio" onclick="mostrarPagina('inicio'); return false;" aria-label="Café Cultural - início">
+      <img src="imagens/logo.png" alt="Logo Café Cultural" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+      <span class="marca-texto">café <strong>cultural</strong><i>.</i></span>
+    </a>
+
+    <nav aria-label="Navegação principal">
+      <a href="#inicio" class="ativo" onclick="mostrarPagina('inicio'); return false;">Início</a>
+      <a href="#evento" onclick="mostrarPagina('evento'); return false;">Agenda</a>
+      <a href="#divulgar" onclick="mostrarPagina('divulgar'); return false;">Divulgue seu evento</a>
+    </nav>
+
+    <a class="botao-topo" href="#evento" onclick="mostrarPagina('evento'); return false;">
+      Próximo evento <span>↗</span>
+    </a>
+  </header>
+
+  <main class="conteudo-principal">
+    <!-- TELA INÍCIO -->
+    <section id="inicio" class="pagina ativa">
+      <div class="hero">
+        <div class="hero-texto">
+          <div class="eyebrow"><span class="ponto"></span> UM ESPAÇO PARA SENTIR</div>
+          <h1>Seu lugar.<br>Seu ritmo.<br><em>Sua cultura.</em></h1>
+          <p class="hero-descricao">Um café no coração da cidade, onde a arte encontra a conversa e cada encontro pode virar uma boa história.</p>
+          <div class="hero-acoes">
+            <a class="botao botao-vermelho" href="#evento" onclick="mostrarPagina('evento'); return false;">Explore a agenda <span>↗</span></a>
+            <span class="nota-hero">Café especial · Arte local · Encontros reais</span>
+          </div>
+          <div class="hero-assinatura">MAIS QUE CAFÉ. UM PONTO DE ENCONTRO.</div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-imagem">
+            <img src="imagens/banner.jpg" alt="Ambiente do Café Cultural" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+          </div>
+          <div class="selo-redondo" aria-label="Café, arte e cultura">
+            <span>CAFÉ</span><b>✳</b><span>ARTE</span><b>✳</b><span>CULTURA</span>
+          </div>
+          <div class="legenda-foto"><span>01 / 03</span> UM LUGAR PARA FICAR MAIS UM POUCO</div>
+        </div>
+      </div>
+
+      <div class="faixa-manifesto">
+        <span>Um café para ficar.</span><i>✳</i>
+        <span>Uma arte para descobrir.</span><i>✳</i>
+        <span>Uma história para compartilhar.</span>
+      </div>
+
+      <section class="secao secao-agenda">
+        <div class="cabecalho-secao">
+          <div>
+            <div class="eyebrow"><span class="ponto"></span> ACONTECE POR AQUI</div>
+            <h2>Encontros que<br><em>ficam com a gente.</em></h2>
+          </div>
+          <a class="link-seta" href="#evento" onclick="mostrarPagina('evento'); return false;">Ver detalhes do evento <span>↗</span></a>
+        </div>
+
+        <article class="evento-destaque">
+          <div class="evento-foto">
+            <img src="imagens/evento.jpg" alt="Noite de MPB acústico" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+            <span class="tag-foto">AO VIVO · 05 DEZ</span>
+          </div>
+          <div class="evento-texto">
+            <div class="evento-meta"><span>01 — MÚSICA</span><span>DEZEMBRO 2026</span></div>
+            <h3>Noite de<br><em>MPB acústico.</em></h3>
+            <p>Voz, violão e canções para ouvir sem pressa. Uma noite especial com artistas da cena local, café e boas companhias.</p>
+            <div class="evento-infos">
+              <span>05 dez. 2026</span><span>19h30</span><span>R$ 20</span>
+            </div>
+            <a class="link-seta" href="#evento" onclick="mostrarPagina('evento'); return false;">Conheça o evento <span>↗</span></a>
+          </div>
+          <div class="numero-decorativo">01</div>
+        </article>
+      </section>
+
+      <section class="secao experiencias">
+        <div class="cabecalho-secao cabecalho-experiencias">
+          <div>
+            <div class="eyebrow"><span class="ponto"></span> MUITAS FORMAS DE EXPRESSÃO</div>
+            <h2>A cultura não<br>tem <em>uma só forma.</em></h2>
+          </div>
+          <p>Tem espaço para experimentar, descobrir talentos e olhar a cidade por outros ângulos.</p>
+        </div>
+        <div class="grade-experiencias">
+          <article class="experiencia experiencia-grande">
+            <img src="imagens/mini1.jpg" alt="Oficina de aquarela" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+            <div class="experiencia-legenda"><span>01 / CRIATIVIDADE</span><h3>Oficina de aquarela</h3></div>
+            <span class="experiencia-seta">↗</span>
+          </article>
+          <article class="experiencia">
+            <img src="imagens/mini2.jpg" alt="Exposição de fotografia" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+            <div class="experiencia-legenda"><span>02 / EXPOSIÇÃO</span><h3>Fotografia e expressão</h3></div>
+            <span class="experiencia-seta">↗</span>
+          </article>
+          <article class="experiencia">
+            <img src="imagens/mini3.jpg" alt="Sarau de poesia" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+            <div class="experiencia-legenda"><span>03 / LITERATURA</span><h3>Sarau de poesia</h3></div>
+            <span class="experiencia-seta">↗</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="convite">
+        <div class="convite-simbolo">✳</div>
+        <div>
+          <div class="eyebrow">IDEIAS BOAS MERECEM ESPAÇO</div>
+          <h2>Tem uma ideia<br>para colocar no <em>mundo?</em></h2>
+        </div>
+        <a class="botao botao-creme" href="#divulgar" onclick="mostrarPagina('divulgar'); return false;">Divulgue seu evento <span>↗</span></a>
+      </section>
+    </section>
+
+    <!-- TELA EVENTO -->
+    <section id="evento" class="pagina">
+      <div class="pagina-cabecalho">
+        <a class="voltar" href="#inicio" onclick="mostrarPagina('inicio'); return false;">← Voltar ao início</a>
+        <div class="eyebrow"><span class="ponto"></span> AGENDA CULTURAL · DEZEMBRO 2026</div>
+        <h1>Uma noite para<br><em>sentir a música.</em></h1>
+      </div>
+
+      <div class="evento-pagina-foto">
+        <img src="imagens/evento.jpg" alt="Noite de MPB acústico" onerror="this.onerror=null; this.src='imagens/espaco.svg';">
+        <div class="foto-sobretexto"><span>CAFÉ CULTURAL APRESENTA</span><strong>Noite de MPB acústico</strong></div>
+      </div>
+
+      <div class="detalhes-layout">
+        <div class="sobre-evento">
+          <div class="eyebrow"><span class="ponto"></span> SOBRE O EVENTO</div>
+          <h2>Canções que aproximam.<br><em>Pessoas que se encontram.</em></h2>
+          <p>Prepare-se para uma noite especial de MPB acústico, com voz e violão de artistas da cena local. Um encontro para desacelerar, ouvir boa música e aproveitar o clima acolhedor do Café Cultural.</p>
+          <p>Chame quem você gosta e venha viver uma noite de música, café e boas histórias.</p>
+          <a class="botao botao-vermelho" href="#divulgar" onclick="mostrarPagina('divulgar'); return false;">Quero divulgar um evento <span>↗</span></a>
+        </div>
+        <aside class="ficha-evento">
+          <div class="ficha-topo"><span>ANOTE NA AGENDA</span><b>01 / 01</b></div>
+          <h3>Informações<br><em>essenciais.</em></h3>
+          <div class="ficha-item"><span>DATA</span><strong>05 de dezembro de 2026</strong></div>
+          <div class="ficha-item"><span>HORÁRIO</span><strong>19h30</strong></div>
+          <div class="ficha-item"><span>LOCAL</span><strong>Salão principal, Café Cultural</strong></div>
+          <div class="ficha-item"><span>ENDEREÇO</span><strong>Centro Histórico, Porto Alegre — RS</strong></div>
+          <div class="ficha-item"><span>INGRESSO</span><strong>R$ 20</strong></div>
+          <div class="ficha-rodape">MÚSICA BOA, CAFÉ E COMPANHIA.</div>
+        </aside>
+      </div>
+      <section class="convite convite-menor">
+        <div><div class="eyebrow">A CULTURA ACONTECE COM VOCÊ</div><h2>Seu evento também<br>pode <em>estar aqui.</em></h2></div>
+        <a class="botao botao-creme" href="#divulgar" onclick="mostrarPagina('divulgar'); return false;">Envie sua proposta <span>↗</span></a>
+      </section>
+    </section>
+
+    <!-- TELA DIVULGAR -->
+    <section id="divulgar" class="pagina">
+      <div class="divulgar-layout">
+        <div class="divulgar-intro">
+          <a class="voltar" href="#inicio" onclick="mostrarPagina('inicio'); return false;">← Voltar ao início</a>
+          <div class="eyebrow"><span class="ponto"></span> SEU EVENTO TEM ESPAÇO AQUI</div>
+          <h1>Ideias boas<br>merecem ser<br><em>compartilhadas.</em></h1>
+          <p>Tem uma apresentação, exposição, oficina ou encontro cultural? Conta pra gente. Queremos conhecer sua ideia!</p>
+          <div class="nota-cultural"><span>✳</span><p>Acreditamos que a cultura cresce quando diferentes pessoas têm espaço para criar, mostrar e compartilhar.</p></div>
+          <div class="texto-lateral">CULTURA LOCAL. NOVAS CONEXÕES. OUTRAS POSSIBILIDADES.</div>
+        </div>
+
+        <div class="formulario-card">
+          <div class="formulario-cabecalho"><span>FALE COM A GENTE</span><span>FORMULÁRIO 01</span></div>
+          <h2>Apresente sua ideia.</h2>
+          <p>Preencha os dados do seu evento abaixo.</p>
+          <form id="formulario" onsubmit="enviarFormulario(event)">
+            <label for="nome">Nome do evento</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Noite de música" required>
+
+            <div class="campos-duplos">
+              <div><label for="data">Data</label><input type="date" id="data" name="data" required></div>
+              <div><label for="horario">Horário</label><input type="time" id="horario" name="horario" required></div>
+            </div>
+
+            <label for="preco">Preço</label>
+            <input type="text" id="preco" name="preco" placeholder="Gratuito ou R$ 20" required>
+
+            <label for="descricao">Conte um pouco sobre o evento</label>
+            <textarea id="descricao" name="descricao" rows="5" placeholder="Qual é a ideia? Quem participa? Como vai funcionar?" required></textarea>
+
+            <button class="botao botao-vermelho botao-enviar" type="submit">Enviar proposta <span>↗</span></button>
+          </form>
+          <p id="mensagem" role="status" aria-live="polite">✓ Proposta enviada! Esta é uma demonstração: o evento ainda não foi publicado no site.</p>
+          <div class="aviso-form">* Este formulário é demonstrativo e não envia os dados para um servidor.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape-principal">
+      <div class="rodape-marca">
+        <a href="#inicio" onclick="mostrarPagina('inicio'); return false;">café <strong>cultural</strong><i>.</i></a>
+        <p>Um espaço para viver a cultura.</p>
+      </div>
+      <div class="rodape-coluna"><span>ONDE ESTAMOS</span><p>Centro Histórico<br>Porto Alegre, RS</p></div>
+      <div class="rodape-coluna"><span>EXPLORE</span><a href="#inicio" onclick="mostrarPagina('inicio'); return false;">Início</a><a href="#evento" onclick="mostrarPagina('evento'); return false;">Agenda</a><a href="#divulgar" onclick="mostrarPagina('divulgar'); return false;">Divulgue seu evento</a></div>
+    </div>
+    <div class="rodape-final"><span>© 2026 CAFÉ CULTURAL</span><span>CAFÉ · ARTE · ENCONTROS</span><span>FEITO PARA COMPARTILHAR.</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
